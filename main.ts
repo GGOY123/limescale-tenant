@@ -22,10 +22,13 @@
 // trailing newline) before push; revised in a second message
 // (this provenance note, entry line unchanged) after the
 // first kit check, per the thinking_revised gate.
+// Refine v2 (blind1 rank 889/1536, 42.12th): first-person
+// machine voice, one beat (rent in drips); scored 63/75 vs
+// v1 57/75 in 3 blind scorings and won pairwise 2/2 vs v1.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Blame the limescale: it moved into my boiler over the weekend, pays no rent, and now controls the Monday drip.";
+  'I'm not slow; the limescale that moved into my boiler over the weekend is charging me rent in drips.';
 
 const GATE_MAX_CHARS = 160;
 

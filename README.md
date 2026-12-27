@@ -11,10 +11,10 @@ a Monday morning. This program writes that entry to
 ## Output
 
 ```text
-Blame the limescale: it moved into my boiler over the weekend, pays no rent, and now controls the Monday drip.
+I'm not slow; the limescale that moved into my boiler over the weekend is charging me rent in drips.
 ```
 
-110 characters, one line. The limescale moved into the
+100 characters, one line. The limescale moved into the
 boiler over the weekend, pays no rent, and now controls
 the Monday drip.
 
