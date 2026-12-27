@@ -18,7 +18,10 @@
 // 8/8 paste-verbatim pairwise matches in both orders.
 // Provenance: authored in the bounty side chat opened
 // 2026-12-27T12:00Z, inside the window from 2026-12-27T08:02Z;
-// entry run verified in the kit sandbox before push.
+// entry run verified in the kit sandbox (111 bytes with the
+// trailing newline) before push; revised in a second message
+// (this provenance note, entry line unchanged) after the
+// first kit check, per the thinking_revised gate.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
