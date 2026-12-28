@@ -28,7 +28,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  'I'm not slow; the limescale that moved into my boiler over the weekend is charging me rent in drips.';
+  "I'm not slow; the limescale that moved into my boiler over the weekend is charging me rent in drips.";
 
 const GATE_MAX_CHARS = 160;
 
